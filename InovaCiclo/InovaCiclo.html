@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 🌱 Coleta Seletiva Mirandópolis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div style="text-align: center;">
+    <img src="imagens/logo inovaciclo-Photoroom.png" alt="Logo InovaCiclo" style="height: 200px; " />
+  </div>
+</header>
+
+    <nav>
+        <ul>
+            <li><a href="#calendario">Calendário</a></li>
+            <li><a href="#mapa">Mapa da Cidade</a></li>
+            <li><a href="#bairros">Bairros e Dias</a></li>
+            <li><a href="#dicas">Dicas de Reciclagem</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Seção do Calendário -->
+        <section id="calendario" class="section">
+            <h2>Calendário de Coleta - Junho 2023</h2>
+            <p>Confira abaixo os dias de coleta seletiva neste mês. Os dias marcados em verde são dias de coleta em algum bairro da cidade.</p>
+            <div class="calendario">
+                <!-- Dias da semana -->
+                <div class="dia-semana">Dom</div>
+                <div class="dia-semana">Seg</div>
+                <div class="dia-semana">Ter</div>
+                <div class="dia-semana">Qua</div>
+                <div class="dia-semana">Qui</div>
+                <div class="dia-semana">Sex</div>
+                <div class="dia-semana">Sáb</div>
+
+                <!-- Dias vazios do início -->
+                <div class="dia-calendario"></div>
+                <div class="dia-calendario"></div>
+                <div class="dia-calendario"></div>
+                <div class="dia-calendario"></div>
+
+                <!-- Dias do mês -->
+                <!-- Exemplo de dia com coleta -->
+                <div class="dia-calendario">
+                    <div class="dia-numero">1</div>
+                    <span class="evento-coleta">Coleta</span>
+                </div>
+                <div class="dia-calendario coleta-dia">
+                    <div class="dia-numero">2</div>
+                    <span class="evento-coleta">Coleta</span>
+                </div>
+                <div class="dia-calendario">
+                    <div class="dia-numero">3</div>
+                </div>
+
+                <!-- continue com os demais dias conforme necessário... -->
+                <!-- O restante da tabela de dias do mês continua aqui... -->
+
+            </div>
+
+            <!-- Legenda -->
+            <div style="margin-top: 20px; display: flex; gap: 15px; flex-wrap: wrap;">
+                <div style="display: flex; align-items: center;">
+                    <div style="width: 20px; height: 20px; background-color: #FFD700; margin-right: 8px; border: 1px solid #FFA500;"></div>
+                    <span>Hoje</span>
+                </div>
+                <div style="display: flex; align-items: center;">
+                    <div style="width: 20px; height: 20px; background-color: #E6F7EA; margin-right: 8px; border-left: 4px solid #2E8B57;"></div>
+                    <span>Dia de coleta</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção do Mapa -->
+        <section id="mapa" class="section">
+            <h2>Mapa da Cidade - Rotas de Coleta</h2>
+            <p>Visualize as rotas de coleta seletiva em Mirandópolis. Cada cor representa uma rota diferente.</p>
+            <div class="mapa-container">
+                <div class="mapa-placeholder">
+                    <iframe src="https://www.google.com/maps/embed?pb=..." width="100%" height="100%" style="border:0;" allowfullscreen loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <!-- Tabela com rotas -->
+            <div style="overflow-x: auto;">
+                <table>
+                    <tr>
+                        <th>Rota</th>
+                        <th>Cor no Mapa</th>
+                        <th>Bairros Atendidos</th>
+                        <th>Dias de Coleta</th>
+                    </tr>
+                    <!-- Exemplo de linha -->
+                    <tr>
+                        <td>Rota 1</td>
+                        <td><div style="width: 20px; height: 20px; background-color: #FF5733;"></div></td>
+                        <td>Centro, Vila Operária</td>
+                        <td>Segunda e Quarta</td>
+                    </tr>
+                    <!-- Outras rotas... -->
+                </table>
+            </div>
+        </section>
+
+        <!-- Seção de Bairros -->
+        <section id="bairros" class="section">
+            <h2>Dias de Coleta por Bairro</h2>
+            <p>Encontre abaixo os dias de coleta seletiva para cada bairro de Mirandópolis.</p>
+            <div style="overflow-x: auto;">
+                <table>
+                    <tr>
+                        <th>Bairro</th>
+                        <th>Dias de Coleta</th>
+                        <th>Rota</th>
+                    </tr>
+                    <!-- Exemplo de bairro -->
+                    <tr>
+                        <td>Centro</td>
+                        <td>Segunda-feira e Quarta-feira</td>
+                        <td>Rota 1</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div style="margin-top: 30px; background-color: #F0FFF4; padding: 20px; border-radius: 8px;">
+                <h3>Como preparar seu lixo reciclável</h3>
+                <ol>
+                    <li>Separe os materiais por tipo</li>
+                    <li>Lave as embalagens</li>
+                    <li>Reduza o volume</li>
+                    <li>Use sacos transparentes</li>
+                    <li>Coloque na calçada no dia da coleta</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Seção de Dicas -->
+        <section id="dicas" class="section">
+            <h2>Como Participar e Benefícios da Reciclagem</h2>
+            <div class="material-grid">
+                <!-- Card: Plástico -->
+                <div class="material-card">
+                    <h4>Plástico</h4>
+                    <ul>
+                        <li>Garrafas PET</li>
+                        <li>Embalagens</li>
+                    </ul>
+                    <div class="dica"><strong>Dica:</strong> Retire as tampas.</div>
+                </div>
+                <!-- Outros cards: Vidro, Metal, Papel -->
+            </div>
+
+            <!-- Dicas gerais -->
+            <h3 style="margin-top: 30px;">Dicas para uma reciclagem eficiente</h3>
+            <div class="dica">Lave as embalagens antes de descartar.</div>
+
+            <div style="margin-top: 30px; background-color: #E6F7EA; padding: 20px; border-radius: 8px;">
+                <h3>Benefícios da Reciclagem para Mirandópolis</h3>
+                <ul>
+                    <li>Redução de 30% no lixo enviado ao aterro</li>
+                    <li>Geração de empregos</li>
+                    <li>Economia de recursos</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Seção de Contato -->
+        <section id="contato" class="section">
+            <h2>Contato e Informações</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                <div>
+                    <h3>Secretaria de Meio Ambiente</h3>
+                    <p><strong>Endereço:</strong> Rua das Flores, 123</p>
+                    <p><strong>Telefone:</strong> (18) 3701-1234</p>
+                </div>
+                <div>
+                    <h3>Dúvidas Frequentes</h3>
+                    <p><strong>O que fazer se a coleta não passou?</strong> Contate a Secretaria.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p><strong>Prefeitura Municipal de Mirandópolis</strong> - Secretaria de Meio Ambiente</p>
+        <p>Telefone: (18) 3701-1234 | E-mail: meioambiente@mirandopolis.sp.gov.br</p>
+        <p>&copy; 2023 - Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>
